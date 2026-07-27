@@ -72,19 +72,19 @@ sudo curl -sSL https://raw.githubusercontent.com/ros/rosdistro/master/ros.key \
 -o /usr/share/keyrings/ros-archive-keyring.gpg
 ```
 
+Add the ROS 2 Repository
+
+```bash
+echo "deb [arch=amd64 signed-by=/usr/share/keyrings/ros-archive-keyring.gpg] http://packages.ros.org/ros2/ubuntu jammy main" | sudo tee /etc/apt/sources.list.d/ros2.list > /dev/null
+```
+
 **Screenshot**
 
 ![Curl](Downloading%20ROS/curl.png)
 
 ---
 
-## 4. Add the ROS 2 Repository
-
-```bash
-echo "deb [arch=amd64 signed-by=/usr/share/keyrings/ros-archive-keyring.gpg] http://packages.ros.org/ros2/ubuntu jammy main" | sudo tee /etc/apt/sources.list.d/ros2.list > /dev/null
-```
-
-Update package lists.
+## 4. Update package lists.
 
 ```bash
 sudo apt update
@@ -170,7 +170,7 @@ After completing the installation, the following command was used:
 ros2 --version
 ```
 
-It returned an error because the `ros2` command-line tool does not support the `--version` option in ROS 2 Humble.
+It returned an error because the `ros2` command-line tool does not support the `-version` & `--version` option in ROS 2 Humble.
 
 **Screenshot**
 
